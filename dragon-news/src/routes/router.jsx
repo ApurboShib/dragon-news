@@ -12,6 +12,7 @@ const router = createBrowserRouter([
       {
         path: "/catagory/:id",
         Component: CatagoryPages,
+        loader: () => fetch("/demo-data/news.json"),
       },
     ],
   },

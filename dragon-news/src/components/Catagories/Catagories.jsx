@@ -16,7 +16,7 @@ const Catagories = () => {
           className={
             "btn bg-base-100 border-0 hover:bg-base-200 font-semibold text-accent"
           }
-          to={`/Catagory/${catagories.id}`}
+          to={`/catagory/${catagories.id}`}
         >
           {catagories.name}
         </NavLink>
